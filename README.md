@@ -2,7 +2,7 @@
 
 A single-file HTML/CSS/JS 2026 World Cup prediction game built for the **Frontend Engineering with Prediction Game** project on ProoV.
 
-**Live demo:** `https://kashishpatnaik.github.io/predict_the_cup/predictor.html` *(available once GitHub Pages is enabled)*
+**Live demo:** `https://kashishpatnaik.github.io/predict_the_cup/predictor.html` 
 
 ## Features
 
